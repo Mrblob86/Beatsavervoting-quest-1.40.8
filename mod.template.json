@@ -1,0 +1,16 @@
+{
+    "_QPVersion": "0.1.1",
+    "name": "BeatSaverVoting",
+    "id": "beatsavervoting",
+    "author": "RedBrumbler",
+    "version": "${version}",
+    "packageId": "com.beatgames.beatsaber",
+    "packageVersion": "1.40.8_7379",
+    "description": "Quest mod to allow users to vote on beatsaver",
+    "dependencies": [],
+    "lateModFiles": [
+        "libbeatsavervoting.so"
+    ],
+    "libraryFiles": [],
+    "fileCopies": []
+}
