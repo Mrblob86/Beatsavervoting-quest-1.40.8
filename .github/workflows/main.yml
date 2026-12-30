@@ -11,6 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Unpack source zip
+        run: |
+          unzip -o BeatSaverVoting-1_40_8-source.zip
+          test -f scripts/build.ps1
+
       - uses: seanmiddleditch/gha-setup-ninja@v5
 
       - uses: nttld/setup-ndk@v1
